@@ -84,6 +84,11 @@ https://raw.githubusercontent.com/NuvioMedia/NuvioTVWebOS/main/webosbrew/apps.js
 
 - Return to the apps list and install Nuvio TV.
 
+The Homebrew package metadata is checked hourly against the latest stable
+NuvioTVSmart release and can also be updated manually using the **Update webOS
+Homebrew package** GitHub Actions workflow. The workflow requires Actions to
+have permission to write repository contents.
+
 #### Manual IPK install
 
 Download the latest `.ipk` package from [GitHub Releases](https://github.com/NuvioMedia/NuvioWeb/releases/latest).
